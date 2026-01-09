@@ -11,7 +11,7 @@ import SwiftUI
 struct OnboardingProcessApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            OnboardingScreen()
         }
     }
 }
